@@ -1,0 +1,181 @@
+=== ALL DEVELOPERS COMPREHENSIVE DUMP ===
+[dev_001] Arjun Mehta (arjun_builds) - Age: 4.2y | Location: Bengaluru
+  Languages (4): {'TypeScript': 52, 'Rust': 24, 'Python': 15, 'Go': 9}
+  Frameworks (4): ['Next.js', 'React', 'Tokio', 'FastAPI']
+  Top Repos (3): Tests=2/3, CI=1/3, Readme=3/3 => Prod Readiness: 60.0%
+  Heatmap monthly: [201, 245, 189, 267, 231, 198, 224, 256, 189, 194, 212, 206]
+  Heatmap Mean: 217.7, Std: 25.7, Coeff of Var: 0.12
+  PRs: opened=89, merged=74, unmerged=15, reviewed=8, avg_loc=340, avg_merge_h=6.2
+  Issues: opened=34, closed=28, avg_resp_h=4.1
+  Growth/Velocity trend: 12% | Commits/Yr: 916.0 | Repos/Yr: 5.5
+  WUE: Total=2, Won=0, Podiums=0, WinRate=0%, SubmissionSpeed=early, SubRate=100%, AvgJudge=6.4, Captains=0
+  WUE Roles: {'builder': 2, 'designer': 0, 'pm': 0, 'pitcher': 0} | Tags: ['technically strong', 'solo effort visible', 'presentation needs work'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_002] Priya Ranganathan (priya_ships) - Age: 3.1y | Location: Chennai
+  Languages (4): {'Go': 61, 'Rust': 22, 'Python': 12, 'Shell': 5}
+  Frameworks (3): ['gin', 'cobra', 'actix-web']
+  Top Repos (3): Tests=3/3, CI=2/3, Readme=3/3 => Prod Readiness: 86.7%
+  Heatmap monthly: [178, 189, 156, 201, 234, 267, 189, 178, 145, 189, 156, 142]
+  Heatmap Mean: 185.3, Std: 34.9, Coeff of Var: 0.19
+  PRs: opened=67, merged=58, unmerged=9, reviewed=4, avg_loc=425, avg_merge_h=8.7
+  Issues: opened=22, closed=19, avg_resp_h=6.3
+  Growth/Velocity trend: 8% | Commits/Yr: 946.5 | Repos/Yr: 5.8
+  WUE: Total=1, Won=0, Podiums=0, WinRate=0%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=7.1, Captains=0
+  WUE Roles: {'builder': 1, 'designer': 0, 'pm': 0, 'pitcher': 0} | Tags: ['clean code', 'solid architecture', 'underwhelming pitch'] | Themes: {'Open Source and Innovation': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_003] Kabir Deshmukh (kabir_solo) - Age: 5.7y | Location: Pune
+  Languages (4): {'TypeScript': 45, 'Swift': 28, 'Python': 18, 'JavaScript': 9}
+  Frameworks (4): ['Electron', 'React', 'SwiftUI', 'Django']
+  Top Repos (3): Tests=2/3, CI=2/3, Readme=3/3 => Prod Readiness: 73.3%
+  Heatmap monthly: [432, 398, 367, 289, 234, 178, 145, 89, 67, 45, 32, 12]
+  Heatmap Mean: 190.7, Std: 144.4, Coeff of Var: 0.76
+  PRs: opened=134, merged=121, unmerged=13, reviewed=6, avg_loc=510, avg_merge_h=4.3
+  Issues: opened=45, closed=41, avg_resp_h=3.2
+  Growth/Velocity trend: -68% | Commits/Yr: 793.2 | Repos/Yr: 7.2
+  WUE: Total=0, Won=0, Podiums=0, WinRate=0%, SubmissionSpeed=None, SubRate=0%, AvgJudge=None, Captains=0
+  WUE Roles: {'builder': 0, 'designer': 0, 'pm': 0, 'pitcher': 0} | Tags: [] | Themes: {}
+--------------------------------------------------------------------------------
+[dev_004] Aditi Kulkarni (aditi_reviews) - Age: 3.4y | Location: Hyderabad
+  Languages (3): {'Python': 68, 'TypeScript': 22, 'Shell': 10}
+  Frameworks (3): ['FastAPI', 'pytest', 'Next.js']
+  Top Repos (3): Tests=3/3, CI=3/3, Readme=3/3 => Prod Readiness: 100.0%
+  Heatmap monthly: [67, 71, 68, 82, 78, 74, 89, 91, 76, 82, 69, 54]
+  Heatmap Mean: 75.1, Std: 9.9, Coeff of Var: 0.13
+  PRs: opened=47, merged=42, unmerged=5, reviewed=218, avg_loc=180, avg_merge_h=12.4
+  Issues: opened=89, closed=76, avg_resp_h=1.8
+  Growth/Velocity trend: 4% | Commits/Yr: 262.4 | Repos/Yr: 2.4
+  WUE: Total=3, Won=0, Podiums=1, WinRate=0%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=7.4, Captains=0
+  WUE Roles: {'builder': 3, 'designer': 0, 'pm': 1, 'pitcher': 0} | Tags: ['excellent teamwork', 'reliable execution', 'strong QA'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 0}, 'Cybersecurity': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_005] Rohan Iyer (rohan_maintains) - Age: 6.2y | Location: Bengaluru
+  Languages (4): {'TypeScript': 58, 'JavaScript': 28, 'Python': 9, 'Shell': 5}
+  Frameworks (4): ['React', 'webpack', 'ESLint', 'Jest']
+  Top Repos (3): Tests=3/3, CI=3/3, Readme=3/3 => Prod Readiness: 100.0%
+  Heatmap monthly: [134, 156, 143, 178, 189, 167, 145, 178, 156, 189, 167, 78]
+  Heatmap Mean: 156.7, Std: 29.2, Coeff of Var: 0.19
+  PRs: opened=78, merged=71, unmerged=7, reviewed=342, avg_loc=220, avg_merge_h=18.6
+  Issues: opened=34, closed=187, avg_resp_h=2.4
+  Growth/Velocity trend: -3% | Commits/Yr: 302.6 | Repos/Yr: 1.9
+  WUE: Total=1, Won=0, Podiums=0, WinRate=0%, SubmissionSpeed=last_minute, SubRate=100%, AvgJudge=6.8, Captains=0
+  WUE Roles: {'builder': 1, 'designer': 0, 'pm': 0, 'pitcher': 0} | Tags: ['over engineered', 'high quality code', 'scope too ambitious'] | Themes: {'Open Source and Innovation': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_006] Sneha Bhattacharya (sneha_docs) - Age: 2.8y | Location: Kolkata
+  Languages (3): {'Python': 74, 'Markdown': 16, 'JavaScript': 10}
+  Frameworks (3): ['Django', 'MkDocs', 'Sphinx']
+  Top Repos (3): Tests=3/3, CI=3/3, Readme=3/3 => Prod Readiness: 100.0%
+  Heatmap monthly: [42, 51, 48, 56, 61, 58, 54, 62, 49, 47, 38, 27]
+  Heatmap Mean: 49.4, Std: 9.7, Coeff of Var: 0.20
+  PRs: opened=34, merged=32, unmerged=2, reviewed=47, avg_loc=145, avg_merge_h=9.8
+  Issues: opened=56, closed=34, avg_resp_h=3.7
+  Growth/Velocity trend: 6% | Commits/Yr: 226.4 | Repos/Yr: 3.2
+  WUE: Total=2, Won=0, Podiums=1, WinRate=0%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=7.6, Captains=0
+  WUE Roles: {'builder': 2, 'designer': 1, 'pm': 0, 'pitcher': 1} | Tags: ['clear documentation', 'well presented', 'reliable teammate'] | Themes: {'AI and Developer Tools': {'participated': 1, 'won': 0}, 'Fintech': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_007] Vikram Sethi (vikram_wins) - Age: 3.9y | Location: Delhi
+  Languages (4): {'TypeScript': 47, 'Python': 34, 'JavaScript': 12, 'Solidity': 7}
+  Frameworks (4): ['Next.js', 'FastAPI', 'LangChain', 'Hardhat']
+  Top Repos (3): Tests=2/3, CI=2/3, Readme=3/3 => Prod Readiness: 73.3%
+  Heatmap monthly: [78, 89, 92, 108, 145, 178, 89, 78, 95, 189, 156, 122]
+  Heatmap Mean: 118.2, Std: 37.7, Coeff of Var: 0.32
+  PRs: opened=56, merged=51, unmerged=5, reviewed=23, avg_loc=380, avg_merge_h=7.2
+  Issues: opened=41, closed=38, avg_resp_h=5.1
+  Growth/Velocity trend: 34% | Commits/Yr: 316.4 | Repos/Yr: 4.1
+  WUE: Total=8, Won=3, Podiums=6, WinRate=37.5%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=8.4, Captains=5
+  WUE Roles: {'builder': 8, 'designer': 0, 'pm': 2, 'pitcher': 5} | Tags: ['exceptional pitch', 'sharp product thinking', 'wins under pressure', 'team leader'] | Themes: {'AI and Developer Tools': {'participated': 3, 'won': 2}, 'Fintech': {'participated': 3, 'won': 1}, 'Cybersecurity': {'participated': 2, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_008] Meera Krishnan (meera_pitches) - Age: 2.4y | Location: Bengaluru
+  Languages (3): {'TypeScript': 68, 'JavaScript': 22, 'Python': 10}
+  Frameworks (3): ['Next.js', 'React', 'Tailwind']
+  Top Repos (3): Tests=0/3, CI=1/3, Readme=3/3 => Prod Readiness: 33.3%
+  Heatmap monthly: [28, 34, 31, 42, 38, 45, 32, 29, 38, 41, 26, 11]
+  Heatmap Mean: 32.9, Std: 8.8, Coeff of Var: 0.27
+  PRs: opened=23, merged=19, unmerged=4, reviewed=14, avg_loc=190, avg_merge_h=14.2
+  Issues: opened=18, closed=12, avg_resp_h=8.3
+  Growth/Velocity trend: -8% | Commits/Yr: 171.7 | Repos/Yr: 2.5
+  WUE: Total=6, Won=2, Podiums=5, WinRate=33.3%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=8.1, Captains=6
+  WUE Roles: {'builder': 3, 'designer': 4, 'pm': 4, 'pitcher': 6} | Tags: ['outstanding storytelling', 'commercial thinking', 'builds strong teams'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 1}, 'Fintech': {'participated': 2, 'won': 1}, 'Space and Defence Tech': {'participated': 2, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_009] Aakash Verma (aakash_versatile) - Age: 4.6y | Location: Mumbai
+  Languages (4): {'TypeScript': 34, 'Python': 28, 'Solidity': 22, 'Go': 16}
+  Frameworks (4): ['Next.js', 'PyTorch', 'Hardhat', 'Fiber']
+  Top Repos (3): Tests=3/3, CI=3/3, Readme=3/3 => Prod Readiness: 100.0%
+  Heatmap monthly: [134, 156, 167, 189, 178, 189, 156, 167, 189, 156, 134, 108]
+  Heatmap Mean: 160.2, Std: 24.2, Coeff of Var: 0.15
+  PRs: opened=89, merged=78, unmerged=11, reviewed=45, avg_loc=310, avg_merge_h=9.4
+  Issues: opened=56, closed=48, avg_resp_h=4.7
+  Growth/Velocity trend: 18% | Commits/Yr: 457.2 | Repos/Yr: 4.1
+  WUE: Total=7, Won=2, Podiums=5, WinRate=28.6%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=7.9, Captains=3
+  WUE Roles: {'builder': 7, 'designer': 0, 'pm': 3, 'pitcher': 3} | Tags: ['technically versatile', 'wins across domains', 'solid execution'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 1}, 'Fintech': {'participated': 2, 'won': 1}, 'Automobile and EV': {'participated': 2, 'won': 0}, 'Critical Minerals and Green Energy': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_010] Ishaan Chaturvedi (ishaan_python) - Age: 3.8y | Location: Bengaluru
+  Languages (3): {'Python': 94, 'Shell': 4, 'Dockerfile': 2}
+  Frameworks (5): ['PyTorch', 'LangChain', 'FastAPI', 'Ray', 'Weights and Biases']
+  Top Repos (3): Tests=3/3, CI=3/3, Readme=3/3 => Prod Readiness: 100.0%
+  Heatmap monthly: [156, 178, 189, 201, 189, 178, 156, 189, 201, 178, 145, 66]
+  Heatmap Mean: 168.8, Std: 35.4, Coeff of Var: 0.21
+  PRs: opened=67, merged=61, unmerged=6, reviewed=18, avg_loc=420, avg_merge_h=11.3
+  Issues: opened=28, closed=24, avg_resp_h=6.2
+  Growth/Velocity trend: 7% | Commits/Yr: 646.3 | Repos/Yr: 3.7
+  WUE: Total=2, Won=1, Podiums=2, WinRate=50%, SubmissionSpeed=early, SubRate=100%, AvgJudge=8.2, Captains=0
+  WUE Roles: {'builder': 2, 'designer': 0, 'pm': 0, 'pitcher': 1} | Tags: ['deep AI expertise', 'narrow but exceptional', 'impressive prototype'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 1}}
+--------------------------------------------------------------------------------
+[dev_011] Tara Nagpal (tara_rust) - Age: 2.9y | Location: Gurugram
+  Languages (3): {'Rust': 91, 'TOML': 5, 'Shell': 4}
+  Frameworks (3): ['Tokio', 'Axum', 'wasm-bindgen']
+  Top Repos (3): Tests=3/3, CI=3/3, Readme=3/3 => Prod Readiness: 100.0%
+  Heatmap monthly: [67, 78, 82, 91, 89, 78, 82, 89, 78, 76, 62, 39]
+  Heatmap Mean: 75.9, Std: 13.8, Coeff of Var: 0.18
+  PRs: opened=34, merged=31, unmerged=3, reviewed=12, avg_loc=280, avg_merge_h=15.8
+  Issues: opened=19, closed=17, avg_resp_h=4.6
+  Growth/Velocity trend: 2% | Commits/Yr: 340.3 | Repos/Yr: 3.8
+  WUE: Total=1, Won=0, Podiums=0, WinRate=0%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=7.3, Captains=0
+  WUE Roles: {'builder': 1, 'designer': 0, 'pm': 0, 'pitcher': 0} | Tags: ['systems programming expertise', 'niche stack choice', 'solid but narrow'] | Themes: {'Cybersecurity': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_012] Nikhil Rao (nikhil_frontend) - Age: 3.2y | Location: Bengaluru
+  Languages (3): {'TypeScript': 89, 'CSS': 8, 'JavaScript': 3}
+  Frameworks (5): ['React', 'Next.js', 'Framer Motion', 'Tailwind', 'Radix UI']
+  Top Repos (3): Tests=3/3, CI=3/3, Readme=3/3 => Prod Readiness: 100.0%
+  Heatmap monthly: [123, 145, 134, 156, 178, 145, 134, 156, 189, 145, 122, 78]
+  Heatmap Mean: 142.1, Std: 27.2, Coeff of Var: 0.19
+  PRs: opened=45, merged=41, unmerged=4, reviewed=34, avg_loc=250, avg_merge_h=8.9
+  Issues: opened=34, closed=28, avg_resp_h=5.4
+  Growth/Velocity trend: 4% | Commits/Yr: 559.1 | Repos/Yr: 4.1
+  WUE: Total=3, Won=1, Podiums=2, WinRate=33.3%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=7.8, Captains=1
+  WUE Roles: {'builder': 3, 'designer': 3, 'pm': 0, 'pitcher': 1} | Tags: ['beautiful UI', 'polished demos', 'frontend excellence'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 1}, 'Fintech': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_013] Ananya Joshi (ananya_rising) - Age: 1.6y | Location: Indore
+  Languages (3): {'Python': 58, 'TypeScript': 34, 'JavaScript': 8}
+  Frameworks (4): ['FastAPI', 'Next.js', 'LangChain', 'OpenAI SDK']
+  Top Repos (3): Tests=2/3, CI=2/3, Readme=3/3 => Prod Readiness: 73.3%
+  Heatmap monthly: [12, 18, 24, 34, 42, 56, 78, 92, 112, 134, 89, 66]
+  Heatmap Mean: 63.1, Std: 37.3, Coeff of Var: 0.59
+  PRs: opened=32, merged=28, unmerged=4, reviewed=8, avg_loc=210, avg_merge_h=7.8
+  Issues: opened=21, closed=17, avg_resp_h=3.9
+  Growth/Velocity trend: 187% | Commits/Yr: 366.9 | Repos/Yr: 5.6
+  WUE: Total=2, Won=1, Podiums=1, WinRate=50%, SubmissionSpeed=early, SubRate=100%, AvgJudge=8.0, Captains=0
+  WUE Roles: {'builder': 2, 'designer': 1, 'pm': 0, 'pitcher': 1} | Tags: ['fast learner', 'impressive first showing', 'clear growth'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 1}}
+--------------------------------------------------------------------------------
+[dev_014] Yash Malhotra (yash_balanced) - Age: 4.1y | Location: Noida
+  Languages (4): {'Go': 42, 'TypeScript': 28, 'Python': 22, 'Shell': 8}
+  Frameworks (5): ['gin', 'gRPC', 'Next.js', 'FastAPI', 'Docker']
+  Top Repos (3): Tests=3/3, CI=3/3, Readme=3/3 => Prod Readiness: 100.0%
+  Heatmap monthly: [156, 167, 178, 189, 178, 167, 178, 189, 167, 178, 156, 108]
+  Heatmap Mean: 167.6, Std: 20.8, Coeff of Var: 0.12
+  PRs: opened=71, merged=64, unmerged=7, reviewed=68, avg_loc=290, avg_merge_h=10.2
+  Issues: opened=42, closed=36, avg_resp_h=4.8
+  Growth/Velocity trend: 5% | Commits/Yr: 533.9 | Repos/Yr: 3.7
+  WUE: Total=4, Won=1, Podiums=3, WinRate=25%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=7.7, Captains=2
+  WUE Roles: {'builder': 4, 'designer': 0, 'pm': 2, 'pitcher': 2} | Tags: ['well rounded', 'no weak areas', 'dependable execution'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 1}, 'Telecom and Connectivity': {'participated': 1, 'won': 0}, 'Fintech': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
+[dev_015] Riya Bansal (riya_transforms) - Age: 3.6y | Location: Jaipur
+  Languages (4): {'TypeScript': 48, 'Python': 38, 'JavaScript': 10, 'Jupyter Notebook': 4}
+  Frameworks (5): ['React', 'Next.js', 'PyTorch', 'Transformers', 'LangChain']
+  Top Repos (3): Tests=2/3, CI=2/3, Readme=3/3 => Prod Readiness: 73.3%
+  Heatmap monthly: [178, 156, 134, 112, 89, 67, 45, 78, 112, 145, 89, 78]
+  Heatmap Mean: 106.9, Std: 38.1, Coeff of Var: 0.36
+  PRs: opened=52, merged=46, unmerged=6, reviewed=22, avg_loc=260, avg_merge_h=9.6
+  Issues: opened=34, closed=27, avg_resp_h=5.8
+  Growth/Velocity trend: -34% | Commits/Yr: 435.3 | Repos/Yr: 3.3
+  WUE: Total=3, Won=0, Podiums=2, WinRate=0%, SubmissionSpeed=on_time, SubRate=100%, AvgJudge=7.5, Captains=1
+  WUE Roles: {'builder': 3, 'designer': 2, 'pm': 1, 'pitcher': 1} | Tags: ['pivoting into AI', 'strong design instincts', 'growing technical range'] | Themes: {'AI and Developer Tools': {'participated': 2, 'won': 0}, 'Fintech': {'participated': 1, 'won': 0}}
+--------------------------------------------------------------------------------
